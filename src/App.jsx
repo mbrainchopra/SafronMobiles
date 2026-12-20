@@ -1005,6 +1005,148 @@ function App() {
           .nav-links { background: #F8FAFF; }
         }
 
+
+        /* Premium web + mobile product showcase */
+        .product-showcase {
+          padding: 100px 0 96px;
+          background: #fff;
+          border-bottom: 1px solid #e6edf7;
+        }
+        .showcase-heading { max-width: 690px; margin: 0 auto 48px; text-align: center; }
+        .showcase-heading h2 {
+          margin-top: 13px; color: #142b4a; font-size: clamp(32px, 4vw, 48px);
+          line-height: 1.12; letter-spacing: -1.8px; font-weight: 700;
+        }
+        .showcase-heading p { margin: 15px auto 0; max-width: 570px; color: #718096; font-size: 14px; line-height: 1.8; }
+        .showcase-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+        .showcase-card {
+          min-width: 0; overflow: hidden; border: 1px solid #e2eaf5; border-radius: 20px;
+          background: linear-gradient(145deg, #f8faff, #eef4ff);
+          box-shadow: 0 16px 44px rgba(16,39,71,.06);
+        }
+        .showcase-mobile { background: linear-gradient(145deg, #f8faff, #f2f0ff); }
+        .showcase-copy { padding: 30px 30px 12px; }
+        .showcase-label { color: #2563eb; font-size: 10px; font-weight: 800; letter-spacing: 1.45px; }
+        .showcase-copy h3 { margin-top: 13px; max-width: 390px; color: #142b4a; font-size: 25px; line-height: 1.2; letter-spacing: -.8px; }
+        .showcase-copy p { margin-top: 11px; max-width: 430px; color: #718096; font-size: 13px; line-height: 1.75; }
+        .showcase-platform { display: inline-flex; margin-top: 17px; padding: 7px 10px; border: 1px solid #dce7f8; border-radius: 30px; background: rgba(255,255,255,.7); color: #42618e; font-size: 10px; font-weight: 700; }
+        .showcase-visual { position: relative; height: 330px; margin: 18px 18px 18px; overflow: hidden; border-radius: 14px; background: #dce7f8; }
+        .showcase-visual > img { width: 100%; height: 100%; display: block; object-fit: cover; opacity: .24; filter: saturate(.7); }
+        .web-screen {
+          position: absolute; left: 7%; right: 7%; top: 12%; bottom: 8%; display: grid; grid-template-columns: 72px 1fr;
+          overflow: hidden; border: 5px solid #fff; border-radius: 10px; background: #fff;
+          box-shadow: 0 18px 42px rgba(16,39,71,.22);
+        }
+        .screen-sidebar { padding: 13px 9px; background: #102747; }
+        .screen-brand { display: block; margin-bottom: 22px; color: #fff; font-size: 8px; font-weight: 800; }
+        .screen-brand span { color: #8db5ff; }
+        .screen-sidebar i { display: block; height: 6px; width: 42px; margin: 13px 0; border-radius: 6px; background: rgba(255,255,255,.22); }
+        .screen-sidebar i.active { background: #6ea0ff; }
+        .screen-content { padding: 13px 14px; min-width: 0; }
+        .screen-topline { display: flex; justify-content: space-between; gap: 8px; color: #718096; font-size: 7px; }
+        .screen-topline b { color: #142b4a; font-size: 10px; }
+        .screen-metrics { display: grid; grid-template-columns: repeat(3,1fr); gap: 6px; margin-top: 14px; }
+        .screen-metrics div { padding: 8px 6px; border: 1px solid #e8eef7; border-radius: 5px; }
+        .screen-metrics small, .screen-metrics strong, .screen-metrics em { display: block; }
+        .screen-metrics small { color: #8390a4; font-size: 6px; }
+        .screen-metrics strong { margin-top: 5px; color: #142b4a; font-size: 13px; }
+        .screen-metrics em { margin-top: 3px; color: #16a477; font-size: 6px; font-style: normal; }
+        .screen-chart { margin-top: 10px; padding: 9px; border: 1px solid #e8eef7; border-radius: 5px; }
+        .chart-heading { display: flex; justify-content: space-between; color: #142b4a; font-size: 7px; font-weight: 700; }
+        .chart-heading span { color: #8390a4; font-weight: 400; }
+        .chart-bars { height: 55px; display: flex; align-items: end; gap: 5px; padding: 8px 5px 0; }
+        .chart-bars i { flex: 1; height: 45%; border-radius: 3px 3px 0 0; background: #9dbcf4; }
+        .chart-bars i:nth-child(3n) { height: 82%; background: #2563eb; }
+        .chart-bars i:nth-child(2n) { height: 62%; }
+        .screen-course { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 9px; color: #7b8799; font-size: 6px; }
+        .screen-course b { grid-column: 1/-1; color: #142b4a; font-size: 7px; }
+        .screen-course span { padding: 7px; background: #f4f7fc; border-radius: 4px; }
+        .mobile-visual { background: #dfe4f7; }
+        .phone-frame {
+          position: absolute; width: 172px; height: 300px; left: 50%; top: 50%; transform: translate(-50%,-50%);
+          padding: 8px; border: 4px solid #172b49; border-radius: 27px; background: #172b49;
+          box-shadow: 0 20px 44px rgba(16,39,71,.3);
+        }
+        .phone-notch { position: absolute; z-index: 2; top: 7px; left: 50%; transform: translateX(-50%); width: 58px; height: 12px; border-radius: 0 0 9px 9px; background: #172b49; }
+        .phone-ui { position: relative; height: 100%; overflow: hidden; padding: 21px 10px 8px; border-radius: 18px; background: #fff; }
+        .phone-greeting { color: #142b4a; font-size: 10px; font-weight: 800; }
+        .phone-greeting span { float: right; color: #2563eb; }
+        .phone-subtitle { margin-top: 4px; color: #8491a4; font-size: 7px; }
+        .phone-banner { margin-top: 12px; padding: 11px; border-radius: 9px; color: #fff; background: linear-gradient(135deg,#102747,#2563eb); }
+        .phone-banner small, .phone-banner b, .phone-banner span { display: block; }
+        .phone-banner small { color: #c6d9ff; font-size: 6px; letter-spacing: .7px; }
+        .phone-banner b { margin-top: 6px; font-size: 12px; line-height: 1.2; }
+        .phone-banner span { margin-top: 7px; color: #d9e5fb; font-size: 6px; }
+        .phone-progress { height: 3px; margin-top: 7px; border-radius: 4px; background: rgba(255,255,255,.3); }
+        .phone-progress i { display: block; width: 62%; height: 100%; border-radius: inherit; background: #fff; }
+        .phone-section-title { display: flex; justify-content: space-between; margin: 14px 0 8px; color: #142b4a; font-size: 8px; font-weight: 800; }
+        .phone-section-title span { color: #2563eb; font-size: 7px; }
+        .phone-course { display: flex; align-items: center; gap: 8px; margin: 7px 0; padding: 7px; border: 1px solid #edf1f7; border-radius: 7px; }
+        .course-art { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 7px; font-style: normal; font-size: 14px; }
+        .art-blue { color: #2563eb; background: #eaf1ff; }
+        .art-violet { color: #7958cf; background: #f0ebff; }
+        .phone-course b, .phone-course small { display: block; }
+        .phone-course b { color: #263c5b; font-size: 7px; }
+        .phone-course small { margin-top: 3px; color: #8a96a8; font-size: 6px; }
+        .phone-bottom { display: flex; justify-content: space-around; margin-top: 10px; padding-top: 7px; border-top: 1px solid #edf1f7; color: #7d8ba1; font-size: 11px; }
+
+        .showcase-student-web { background: linear-gradient(145deg, #f9faff, #eef3ff); }
+        .student-web-visual { background: #dce6f7; }
+        .student-browser {
+          position: absolute; left: 5%; right: 5%; top: 12%; bottom: 9%;
+          overflow: hidden; border: 4px solid #fff; border-radius: 10px;
+          background: #fff; box-shadow: 0 18px 42px rgba(16,39,71,.22);
+        }
+        .student-browser-top { height: 21px; display: flex; align-items: center; gap: 4px; padding: 0 8px; border-bottom: 1px solid #e9eef6; background: #fbfcfe; }
+        .student-browser-top i { width: 5px; height: 5px; border-radius: 50%; background: #d4dce8; }
+        .student-browser-top span { margin-left: 8px; color: #8995a8; font-size: 6px; }
+        .student-browser-body { padding: 11px 12px; }
+        .student-welcome small, .student-welcome b, .student-welcome span { display: block; }
+        .student-welcome small { color: #2563eb; font-size: 6px; font-weight: 800; letter-spacing: .8px; }
+        .student-welcome b { margin-top: 5px; color: #142b4a; font-size: 12px; }
+        .student-welcome span { margin-top: 3px; color: #8390a4; font-size: 7px; }
+        .student-web-progress { display: grid; grid-template-columns: repeat(3,1fr); gap: 5px; margin-top: 11px; }
+        .student-web-progress div { padding: 7px 6px; border: 1px solid #e8eef7; border-radius: 5px; background: #fbfcff; }
+        .student-web-progress small, .student-web-progress b { display: block; }
+        .student-web-progress small { color: #8491a4; font-size: 5px; }
+        .student-web-progress b { margin-top: 4px; color: #142b4a; font-size: 12px; }
+        .student-web-course-title { display: flex; justify-content: space-between; margin: 12px 0 6px; color: #142b4a; font-size: 8px; font-weight: 800; }
+        .student-web-course-title span { color: #2563eb; font-size: 6px; }
+        .student-web-course { display: flex; align-items: center; gap: 7px; margin-top: 6px; padding: 7px; border: 1px solid #edf1f7; border-radius: 6px; }
+        .student-course-art { width: 25px; height: 25px; flex: 0 0 25px; display: grid; place-items: center; border-radius: 6px; color: #2563eb; background: #eaf1ff; font-style: normal; font-size: 12px; }
+        .student-course-art.purple { color: #7958cf; background: #f0ebff; }
+        .student-web-course > span { min-width: 0; flex: 1; }
+        .student-web-course b, .student-web-course small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .student-web-course b { color: #263c5b; font-size: 6px; }
+        .student-web-course small { margin-top: 3px; color: #8a96a8; font-size: 5px; }
+        .student-web-course strong { color: #2563eb; font-size: 7px; }
+        .student-web-course em { display: block; height: 3px; margin-top: 4px; border-radius: 4px; background: #e9eef7; }
+        .student-web-course em i { display: block; width: 68%; height: 100%; border-radius: inherit; background: #2563eb; }
+        .student-web-course:nth-last-child(1) em i { width: 42%; background: #8b72df; }
+        @media (max-width: 1050px) {
+          .showcase-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+
+        .showcase-footnote { margin-top: 18px; color: #94a0b2; text-align: center; font-size: 10px; letter-spacing: .2px; }
+        @media (max-width: 760px) {
+          .product-showcase { padding: 68px 0; }
+          .showcase-grid { grid-template-columns: 1fr; gap: 16px; }
+          .showcase-heading { margin-bottom: 30px; text-align: left; }
+          .showcase-heading p { margin-left: 0; }
+          .showcase-copy { padding: 24px 22px 10px; }
+          .showcase-copy h3 { font-size: 22px; }
+          .showcase-visual { height: 290px; margin: 14px; }
+          .web-screen { left: 4%; right: 4%; grid-template-columns: 58px 1fr; }
+          .screen-sidebar { padding: 12px 7px; }
+          .screen-sidebar i { width: 35px; }
+          .screen-content { padding: 11px 9px; }
+        }
+        @media (max-width: 390px) {
+          .showcase-visual { height: 255px; }
+          .phone-frame { transform: translate(-50%,-50%) scale(.88); }
+          .web-screen { top: 9%; bottom: 7%; }
+        }
+
       `}</style>
 
       <div className="site">
@@ -1027,9 +1169,8 @@ function App() {
               <a href="#home" onClick={closeMenu}>
                 Overview
               </a>
-              <a href="#vision" onClick={closeMenu}>
-                Product vision
-              </a>
+              <a href="#apps" onClick={closeMenu}>Web & mobile</a>
+              <a href="#vision" onClick={closeMenu}>Product vision</a>
               <a href="#technology" onClick={closeMenu}>
                 Technology
               </a>
@@ -1102,7 +1243,7 @@ function App() {
                     FOCUS<strong>Education technology</strong>
                   </div>
                   <div className="hero-note">
-                    FORMAT<strong>Web + mobile applications</strong>
+                    PRODUCT<strong>Web + mobile apps</strong>
                   </div>
                   <div className="hero-note">
                     STATUS<strong>Early exploration</strong>
@@ -1173,6 +1314,110 @@ function App() {
                   EARLY PRODUCT DIRECTION · VISUAL CONCEPT, NOT A LIVE PRODUCT
                 </div>
               </div>
+            </div>
+          </section>
+
+
+          <section className="product-showcase" id="apps">
+            <div className="container">
+              <div className="showcase-heading">
+                <span className="section-kicker">One platform · Two experiences</span>
+                <h2>Designed for every learning moment.</h2>
+                <p>A connected experience across the institution’s web workspace and the learner’s mobile app.</p>
+              </div>
+
+              <div className="showcase-grid">
+                <article className="showcase-card showcase-web">
+                  <div className="showcase-copy">
+                    <span className="showcase-label">01 / WEB APPLICATION</span>
+                    <h3>A complete workspace for institutions.</h3>
+               <p>Manage courses, students, educators, assessments and performance from one centralized dashboard for modern educational institutions.</p>
+                    <span className="showcase-platform">For administrators & educators</span>
+                  </div>
+                  <div className="showcase-visual web-visual">
+                    <img
+                      src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=85"
+                      alt="Modern laptop workspace representing the education web application"
+                      loading="lazy"
+                    />
+                    <div className="web-screen">
+                      <div className="screen-sidebar">
+                        <span className="screen-brand">learn<span>space</span></span>
+                        <i className="active"></i><i></i><i></i><i></i><i></i>
+                      </div>
+                      <div className="screen-content">
+                        <div className="screen-topline"><b>Overview</b><span>Good morning, Admin</span></div>
+                        <div className="screen-metrics">
+                          <div><small>Total learners</small><strong>2,480</strong><em>↗ 12.8%</em></div>
+                          <div><small>Active courses</small><strong>36</strong><em>↗ 4.2%</em></div>
+                          <div><small>Completion</small><strong>84%</strong><em>↗ 8.1%</em></div>
+                        </div>
+                        <div className="screen-chart">
+                          <div className="chart-heading">Learning activity <span>Last 7 days</span></div>
+                          <div className="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                        </div>
+                        <div className="screen-course"><b>Recently updated courses</b><span>UI Design Fundamentals</span><span>Introduction to Programming</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+
+                <article className="showcase-card showcase-student-web">
+                  <div className="showcase-copy">
+                    <span className="showcase-label">02 / STUDENT WEB PORTAL</span>
+                    <h3>The complete learning experience, on the web.</h3>
+                    <p>Students can access their courses, attend live classes, submit assignments, take exams and follow their progress from any browser.</p>
+                    <span className="showcase-platform">For students · Desktop & laptop</span>
+                  </div>
+                  <div className="showcase-visual student-web-visual">
+                    <img
+                      src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=85"
+                      alt="Students learning together with digital resources"
+                      loading="lazy"
+                    />
+                    <div className="student-browser">
+                      <div className="student-browser-top"><i></i><i></i><i></i><span>learnspace.app / student</span></div>
+                      <div className="student-browser-body">
+                        <div className="student-welcome"><small>STUDENT DASHBOARD</small><b>Welcome back, Alex 👋</b><span>Pick up where you left off.</span></div>
+                        <div className="student-web-progress"><div><small>COURSES IN PROGRESS</small><b>04</b></div><div><small>COMPLETED</small><b>12</b></div><div><small>LEARNING HOURS</small><b>28h</b></div></div>
+                        <div className="student-web-course-title">Continue learning <span>View all →</span></div>
+                        <div className="student-web-course"><i className="student-course-art">✳</i><span><b>Full Stack Web Development</b><small>Module 06 · React fundamentals</small><em><i></i></em></span><strong>68%</strong></div>
+                        <div className="student-web-course"><i className="student-course-art purple">◈</i><span><b>UI & UX Design Principles</b><small>Module 03 · Design systems</small><em><i></i></em></span><strong>42%</strong></div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <article className="showcase-card showcase-mobile">
+                  <div className="showcase-copy">
+                    <span className="showcase-label">02 / MOBILE APPLICATION</span>
+                    <h3>Learning that moves with students.</h3>
+                    <p>Give learners a simple mobile space to discover courses, watch lessons, take assessments and track progress.</p>
+                    <span className="showcase-platform">For students · iOS & Android</span>
+                  </div>
+                  <div className="showcase-visual mobile-visual">
+                    <img
+                      src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85"
+                      alt="Learner using digital technology for online education"
+                      loading="lazy"
+                    />
+                    <div className="phone-frame">
+                      <div className="phone-notch"></div>
+                      <div className="phone-ui">
+                        <div className="phone-greeting">Good morning, Alex <span>✦</span></div>
+                        <div className="phone-subtitle">Ready to continue learning?</div>
+                        <div className="phone-banner"><small>CONTINUE LEARNING</small><b>Product Design<br/>Essentials</b><span>Lesson 04 · 18 min left</span><div className="phone-progress"><i></i></div></div>
+                        <div className="phone-section-title">Explore courses <span>See all</span></div>
+                        <div className="phone-course"><i className="course-art art-blue">✳</i><span><b>Web Development</b><small>12 lessons · Beginner</small></span></div>
+                        <div className="phone-course"><i className="course-art art-violet">◈</i><span><b>Creative Thinking</b><small>8 lessons · Intermediate</small></span></div>
+                        <div className="phone-bottom"><i>⌂</i><i>▤</i><i>◷</i><i>◎</i></div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div className="showcase-footnote">Illustrative product direction · Final screens and features will evolve during development.</div>
             </div>
           </section>
 
